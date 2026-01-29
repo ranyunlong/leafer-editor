@@ -1,6 +1,6 @@
 {
   "name": "@leafer-editor/worker",
-  "version": "2.0.0",
+  "version": "2.0.1-beta.3",
   "description": "@leafer-editor/worker",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
@@ -14,7 +14,11 @@
   "types": "types/index.d.ts",
   "unpkg": "dist/worker.min.js",
   "jsdelivr": "dist/worker.min.js",
-  "files": ["src","types","dist"],
+  "files": [
+    "src",
+    "types",
+    "dist"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/leaferjs/leafer-editor.git"
@@ -29,21 +33,21 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer-ui/worker": "2.0.0",
-    "@leafer-ui/draw": "2.0.0",
-    "@leafer-ui/core": "2.0.0",
-    "@leafer-editor/partner": "2.0.0",
-    "@leafer-in/editor": "2.0.0",
-    "@leafer-in/viewport": "2.0.0",
-    "@leafer-in/view": "2.0.0",
-    "@leafer-in/scroll": "2.0.0",
-    "@leafer-in/arrow": "2.0.0",
-    "@leafer-in/find": "2.0.0",
-    "@leafer-in/export": "2.0.0",
-    "@leafer-in/resize": "2.0.0",
-    "@leafer-in/color": "2.0.0",
-    "@leafer-in/text-editor": "2.0.0",
-    "@leafer-in/html": "2.0.0",
-    "@leafer-in/interface": "2.0.0"
+    "@leafer-ui/worker": "workspace:*",
+    "@leafer-ui/draw": "workspace:*",
+    "@leafer-ui/core": "workspace:*",
+    "@leafer-editor/partner": "workspace:*",
+    "@leafer-in/editor": "workspace:*",
+    "@leafer-in/viewport": "workspace:*",
+    "@leafer-in/view": "workspace:*",
+    "@leafer-in/scroll": "workspace:*",
+    "@leafer-in/arrow": "workspace:*",
+    "@leafer-in/find": "workspace:*",
+    "@leafer-in/export": "workspace:*",
+    "@leafer-in/resize": "workspace:*",
+    "@leafer-in/color": "workspace:*",
+    "@leafer-in/text-editor": "workspace:*",
+    "@leafer-in/html": "workspace:*",
+    "@leafer-in/interface": "workspace:*"
   }
 }

@@ -1,12 +1,16 @@
 {
   "name": "@leafer-editor/web",
-  "version": "2.0.0",
+  "version": "2.0.1-beta.3",
   "description": "@leafer-editor/web",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
   "main": "src/index.ts",
   "types": "types/index.d.ts",
-  "files": ["src","types","dist"],
+  "files": [
+    "src",
+    "types",
+    "dist"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/leaferjs/leafer-editor.git"
@@ -19,12 +23,12 @@
     "leaferjs"
   ],
   "dependencies": {
-    "leafer-ui": "2.0.0",
-    "@leafer-ui/draw": "2.0.0",
-    "@leafer-ui/core": "2.0.0",
-    "@leafer-editor/partner": "2.0.0",
-    "@leafer-in/text-editor": "2.0.0",
-    "@leafer-in/html": "2.0.0",
-    "@leafer-in/interface": "2.0.0"
+    "leafer-ui": "workspace:*",
+    "@leafer-ui/draw": "workspace:*",
+    "@leafer-ui/core": "workspace:*",
+    "@leafer-editor/partner": "workspace:*",
+    "@leafer-in/text-editor": "workspace:*",
+    "@leafer-in/html": "workspace:*",
+    "@leafer-in/interface": "workspace:*"
   }
 }
